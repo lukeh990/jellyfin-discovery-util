@@ -27,6 +27,7 @@ IP bf8d4ae90eca.51200 > 255.255.255.255.7359: UDP, length 22
         0x0020:  6973 204a 656c 6c79 6669 6e53 6572 7665  is.JellyfinServe
         0x0030:  723f                                     r?
 ```
+
 2. Servers Respond to Request
 
 The servers create a unicast UDP Datagram in reply to the client. This
@@ -77,6 +78,7 @@ this process as a V2Message.
 ### Download
 
 The latest version of the binary can be simply domloaded with:
+
 ```sh
 # ARM (aarch64)
 wget https://github.com/lukeh990/jellyfin-discovery-util/releases/latest/download/aarch64-jellyfin-discovery-util
@@ -86,6 +88,7 @@ wget https://github.com/lukeh990/jellyfin-discovery-util/releases/latest/downloa
 ```
 
 Remember that if you want to run it you need to do:
+
 ```sh
 chmod +x {ARCH}-jellyfin-discovery-util
 ```
@@ -107,7 +110,8 @@ sudo chown root:root /usr/local/bin/jellyfin-discovery-util
 ```sh
 sudo useradd -M -r jd-util
 ```
-This ceates a new system user (`-r`) with no home directory (`-M`) called 
+
+This ceates a new system user (`-r`) with no home directory (`-M`) called
 `jd-util`. This allows us to protect the root account by running as a less
 privileged user.
 
@@ -169,4 +173,4 @@ sudo journalctl -u jd-util.service
 
 ## License
 
-This project is MIT Licensed. 
+This project is MIT Licensed.
